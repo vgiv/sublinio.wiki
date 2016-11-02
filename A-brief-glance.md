@@ -1,4 +1,4 @@
-# A brief glance
+# A brief glance, or How to translate a text in five minutes
 
 [Install](https://github.com/vgiv/sublinio/wiki/Installation) the program. Run the file `SublinioW.exe` with the command parameter `subliniow_e.ini` and open (the menu command `File -> Open`) a text file that you need to translate (e.g., the sample file `tobe.txt` from the program's archive). You will see on the screen approximately the following:
 
